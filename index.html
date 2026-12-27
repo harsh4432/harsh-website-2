@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #00d4ff;
+            font-size: 35px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        button {
+            background: #00d4ff;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome Harsh!</h1>
+    <p>This is my first professional website.</p>
+    <button onclick="showMessage()">Click Me</button>
+
+<script>
+function showMessage() {
+    alert("Welcome Harsh! Your website is working!");
+}
+</script>
+</body>
+
+<nav class="navbar">
+    <h2>HARSH WEBSITE</h2>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section id="about" class="about">
+    <h1>About Me</h1>
+
+<section id="contact" class="contact">
+    <h1>Contact Me</h1>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text"
+        placeholder="Enter Your Name" required>
+
+        <input type="email"
+        placeholder="Enter Your Email" required>
+
+        <textarea
+        placeholder="Write Your Message"
+        required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<style>
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact input,
+.contact textarea {
+    display: block;
+    width: 85%;
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.contact textarea {
+    height: 100px;
+}
+
+.contact button {
+    cursor: pointer;
+}
+</style>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Thank you! Message submitted.");
+}
+</script>
+
+    <h2>Hello, I'm Harsh 👋</h2>
+
+    <p>
+        I am learning Web Development.
+        I love coding and creating websites.
+    </p>
+
+    <button onclick="showMessage()">
+        Contact Me
+    </button>
+</section>
+
+<style>
+.about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h1 {
+    color: #00d4ff;
+}
+
+.about h2 {
+    font-size: 28px;
+}
+
+.about p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+</style>
+
+<style>
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #202e45;
+    padding: 15px;
+}
+
+.navbar h2 {
+    color: #00d4ff;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+</style>
+
+</html>
